@@ -1,0 +1,66 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Logs
+*.log
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data + MLOps artifacts
+mlruns/
+artifacts/
+models/
+checkpoints/
+outputs/
+reports/
+.dvc/cache/
+.dvc/tmp/
+*.dvc.tmp
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# Local DB artifacts
+*.db
+*.sqlite
+*.sqlite3

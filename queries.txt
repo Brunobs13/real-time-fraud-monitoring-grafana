@@ -1,0 +1,2 @@
+-- Reference moved to docs/grafana_queries.md
+-- Keeping this file for backward compatibility.
